@@ -7,9 +7,12 @@
       "responseHeaders": [
         { "header": "X-Frame-Options", "operation": "remove" },
         { "header": "Content-Security-Policy", "operation": "remove" },
+        { "header": "Cross-Origin-Resource-Policy", "operation": "remove" },
+        { "header": "Cross-Origin-Embedder-Policy", "operation": "remove" },
         { "header": "Access-Control-Allow-Origin", "operation": "set", "value": "*" },
+        { "header": "Access-Control-Allow-Methods", "operation": "set", "value": "GET, PUT, POST, DELETE, HEAD, OPTIONS" },
         { "header": "Access-Control-Allow-Headers", "operation": "set", "value": "*" },
-        { "header": "Access-Control-Allow-Methods", "operation": "set", "value": "*" }
+        { "header": "Access-Control-Allow-Credentials", "operation": "set", "value": "true" }
       ]
     },
     "condition": {
